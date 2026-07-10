@@ -2,24 +2,24 @@
 
 Biólogo, divulgador científico y analista de datos.
 
-Trabajo en la intersección entre análisis de datos, sostenibilidad, medio ambiente, bioeconomía y comunicación científica. Utilizo Python, Pandas, visualización de datos e inteligencia artificial para transformar información compleja en conclusiones claras y útiles para la toma de decisiones.
+Ayudo a convertir datos públicos, científicos y territoriales en análisis claros, visualizaciones útiles y recomendaciones aplicables a sostenibilidad, bioeconomía y toma de decisiones.
+
+Trabajo con Python, Pandas, visualización de datos e inteligencia artificial para transformar información compleja en resultados comprensibles, reproducibles y orientados a la acción.
 
 ## Áreas de trabajo
 
 - Análisis exploratorio de datos
 - Limpieza y preparación de datos
-- Tratamiento de valores faltantes
 - Visualización y storytelling con datos
 - Machine learning aplicado
-- Sostenibilidad, bioeconomía y economía circular
-- Análisis de datos públicos y territoriales
-- Divulgación científica
+- Sostenibilidad y bioeconomía
+- Datos públicos y análisis territorial
 
 ## Proyectos destacados
 
 ### Data Analysis Lab
 
-Repositorio general de prácticas y cuadernos técnicos sobre análisis de datos, limpieza, preparación de variables y machine learning.
+Laboratorio práctico donde documento técnicas reproducibles de exploración, limpieza, imputación, preparación de variables y machine learning.
 
 [Ver repositorio](https://github.com/francorte/data-analysis-lab)
 
@@ -80,13 +80,14 @@ Análisis de datos relacionado con huella de carbono, sostenibilidad y evaluaci�
 - Git y GitHub
 - Inteligencia artificial aplicada al análisis de datos
 
-## En desarrollo
+## Líneas de trabajo actuales
 
-Actualmente estoy construyendo un portfolio progresivo centrado en:
-
+- análisis de datos territoriales y municipales;
+- sostenibilidad y bioeconomía;
 - calidad y limpieza de datos;
-- análisis exploratorio;
-- visualización y comunicación;
-- sostenibilidad y medio ambiente;
-- bioeconomía;
-- oportunidades de negocio basadas en datos.
+- visualización orientada a decisiones;
+- productos e informes basados en datos públicos.
+
+## Colaboraciones
+
+Interesado en proyectos de análisis de datos, sostenibilidad, bioeconomía, medio ambiente y comunicación científica.

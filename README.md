@@ -1,14 +1,45 @@
 # Francisco de la Corte
 
+**Biologist · Data Analyst · Scientific Communicator**
+
+I turn public, scientific and environmental data into clear analysis, useful visualizations and decision-ready reports.
+
+My work combines data analysis, sustainability and scientific communication. I help organizations and professionals understand data quality, detect meaningful patterns and translate evidence into practical recommendations.
+
+[![Kaggle](https://img.shields.io/badge/Kaggle-Francorte-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/francorte)
+[![Location](https://img.shields.io/badge/Huelva-Spain-2E7D32)](https://github.com/francorte)
+
+## What I can help with
+
+- Exploratory data analysis and data-quality assessment
+- Executive reports for business and public-sector decisions
+- Data visualization and evidence-based storytelling
+- Scientific, environmental, territorial and public data
+- Data preparation and reproducible machine-learning workflows
+- Analytical notebooks and data-driven prototypes
+
+## Selected work
+
+| Project | Focus | What it demonstrates |
+|---|---|---|
+| [Carbon Footprint Data Analysis](https://github.com/francorte/carbon-footprint-data-analysis) | Emissions and reduction strategies | Environmental analysis and decision-oriented recommendations |
+| [CAFA 6 Protein Function Prediction](https://github.com/francorte/cafa6-protein-function-prediction) | Bioinformatics and multi-label ML | Integration of biology, data and machine learning |
+| [Adult Income EDA](https://github.com/francorte/eda-adult-income-uci) | Data quality and sociodemographic patterns | Reproducible EDA and responsible interpretation |
+| [PAU Biology Trainer](https://github.com/francorte/pau-biologia) | Educational data product | Turning scientific content into a functional application |
+
+## Core tools
+
+Python · Pandas · NumPy · scikit-learn · SQL · Excel · Jupyter · Matplotlib · Seaborn · Git · GitHub
+
+---
+
+## Portfolio en español
+
 **Biólogo · Analista de datos · Divulgador científico**
 
 Convierto datos públicos, científicos y territoriales en análisis comprensibles, visualizaciones útiles e informes orientados a decisiones.
 
 Mi especialización combina análisis de datos, sostenibilidad y comunicación científica. Trabajo con organizaciones, proyectos y profesionales que necesitan entender sus datos, detectar patrones y convertir los resultados en acciones concretas.
-
-[![GitHub](https://img.shields.io/badge/GitHub-francorte-181717?logo=github)](https://github.com/francorte)
-[![Kaggle](https://img.shields.io/badge/Kaggle-Francorte-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/francorte)
-[![Location](https://img.shields.io/badge/Huelva-Spain-2E7D32)](https://github.com/francorte)
 
 ## Qué puedo aportar
 
@@ -17,7 +48,7 @@ Mi especialización combina análisis de datos, sostenibilidad y comunicación c
 - **Visualización y comunicación:** gráficos, narrativas y resúmenes ejecutivos adaptados a públicos técnicos y no técnicos.
 - **Datos científicos, ambientales y públicos:** análisis aplicados a sostenibilidad, bioeconomía, territorio, salud y educación.
 - **Preparación para machine learning:** limpieza, transformación de variables, pipelines, selección de enfoques y evaluación.
-- **Prototipos y productos basados en datos:** cuadernos reproducibles, herramientas educativas y aplicaciones sencillas.
+- **Prototipos basados en datos:** cuadernos reproducibles, herramientas educativas y aplicaciones sencillas.
 
 ## Proyectos destacados
 
@@ -64,10 +95,10 @@ Aplicación para practicar exámenes PAU de Biología con banco de preguntas, cl
 
 ## Herramientas
 
-**Análisis:** Python, Pandas, NumPy, Excel y Jupyter Notebook  
+**Análisis:** Python, Pandas, NumPy, SQL, Excel y Jupyter Notebook  
 **Visualización:** Matplotlib y Seaborn  
 **Machine learning:** scikit-learn  
-**Desarrollo y reproducibilidad:** Git, GitHub, SQL, Node.js y React  
+**Desarrollo y reproducibilidad:** Git, GitHub, Node.js y React  
 **Comunicación:** informes ejecutivos, storytelling con datos e inteligencia artificial aplicada
 
 ## Áreas de interés
